@@ -1,0 +1,13 @@
+# Ignore uploads folder (user images)
+uploads/
+
+# Ignore sensitive config
+config.php
+
+# Ignore IDE files
+.vscode/
+.idea/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
