@@ -1,0 +1,8 @@
+{
+  "name": "Sunflora Social",
+  "short_name": "Sunflora",
+  "start_url": "/insta_clone/index.php",
+  "display": "standalone",
+  "theme_color": "#F57F17",
+  "background_color": "#FFF3E0"
+}
