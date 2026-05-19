@@ -6,7 +6,7 @@ A complete Instagram-like social media web application with posts, stories, comm
 
 ### Core Features
 - **User Authentication** - Register/Login system
-- **Posts** - Create, read, like, comment on posts
+- **Posts** - Create, read, like, comment on posts, edit, delete
 - **Stories** - Upload images/videos, add captions, 24-hour expiry
 - **Comments** - Comment on posts and stories
 - **Likes** - Like/unlike posts

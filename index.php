@@ -573,6 +573,12 @@ echo "<!-- Debug: Avatar for user: " . $test_user['avatar'] . " -->";
                     <input type="text" name="comment" class="form-control form-control-sm" placeholder="Write a comment..." required>
                     <button class="btn-sunflower" style="padding: 6px 16px; font-size:13px;">Post</button>
                 </div>
+                 <!-- Edit & Delete Buttons-->
+<?php if($post['user_id'] == $user_id): ?>
+    <a href="edit_post.php?id=<?= $post['id'] ?>" class="action-btn" style="color: #F57F17; font-size: 18px;">✏️</a>
+    <button class="action-btn" onclick="deletePost(<?= $post['id'] ?>)" style="color: #dc3545; font-size: 18px; background: none; border: none;">🗑️</button>
+<?php endif; ?>
+</div>
             </form>
         </div>
     </div>
@@ -690,6 +696,11 @@ function sharePost() {
 document.addEventListener('keydown', function(e) {
     if(e.key === 'Escape') closeStoryModal();
 });
+function deletePost(postId) {
+    if(confirm('Are you sure you want to delete this post? This action cannot be undone!')) {
+        window.location.href = 'delete_post.php?id=' + postId;
+    }
+}
 
 </script>
 <!-- Story Modal -->
